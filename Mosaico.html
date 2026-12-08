@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Mosaico</title>
+  <meta name="description" content="Ricomponi il mosaico prima che scada il tempo.">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Mosaico">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Splash -->
+    <section id="splash" class="screen active">
+      <img src="img/ui/introscreen.png" alt="Mosaico">
+    </section>
+
+    <!-- Scelta livelli -->
+    <section id="levels" class="screen">
+      <div id="pages-viewport">
+        <div id="pages"></div>
+      </div>
+      <div id="dots"></div>
+    </section>
+
+    <!-- Gioco -->
+    <section id="game" class="screen">
+      <canvas id="canvas"></canvas>
+      <button id="back" aria-label="Torna ai livelli">&#x2039;</button>
+    </section>
+  </div>
+  <script src="audio.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
